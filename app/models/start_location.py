@@ -12,12 +12,8 @@ class StartLocation(Base):
     place_name = Column(String, nullable=False)
     
     # 카테고리 및 분류
-    primary_type = Column(String, nullable=True)
     primary_type_name = Column(String, nullable=True)
-    collection_types = Column(String, nullable=True)
     category_name = Column(String, nullable=True)
-    category_group_code = Column(String, nullable=True)
-    category_group_name = Column(String, nullable=True)
     
     # 수치형 데이터 및 스키마에 정의된 속성들
     skin_treatment_confidence = Column(String, nullable=True)
@@ -28,7 +24,6 @@ class StartLocation(Base):
     # 연락처 및 주소
     phone = Column(String, nullable=True)
     address_name = Column(String, nullable=True)
-    road_address_name = Column(String, nullable=True)
     place_url = Column(String, nullable=True)
 
     def __repr__(self):

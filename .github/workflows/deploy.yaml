@@ -1,8 +1,7 @@
 name: CI/CD Deploy ML API to EC2
 
+# 온프레미스(afterglow-be의 docker/README.md)로 이전해 push 자동 배포는 껐다. 필요하면 Actions에서 수동 실행.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
